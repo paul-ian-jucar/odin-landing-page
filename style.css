@@ -1,0 +1,164 @@
+* {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    background-color: #1f2937;
+}
+
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 20px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.nav-logo {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav-items a{
+    padding-left: 12px;
+    color: #F9FAF8;
+    text-decoration: none;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: between;
+    gap: 20px;
+    height: 300px;
+    padding: 20px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.hero-details .button {
+    background-color: #3B82F6;
+    color: white;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #E5E7EB;
+    padding: 20px 0;
+}
+
+.content {
+    width: 100%;
+    background-color: #ffffff;
+    color: #1F2937;
+    padding: 50px 0px;
+}
+
+.content h3 {
+    font-size: 36px;
+    font-weight: 900;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.cards {
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    gap: 25px;
+}
+
+.square {
+    border: #3B82F6 3px solid;
+    border-radius: 10px;
+    height: 160px;
+    width: 180px;
+}
+
+.card p{
+    font-size: 18px;
+    padding-top: 10px;
+}
+
+.quote {
+    width: 100%;
+    background-color: #E5E7EB;
+    color: #1F2937;
+    padding: 50px 0;
+}
+
+.quote-details {
+    width: 60%;
+    margin: 0 auto;
+}
+
+.quote p {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote span {
+    display: block;
+    text-align: right;
+}
+
+.action {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 50px 0px;
+    display: flex;
+}
+
+.action .card {
+
+    box-sizing: border-box;
+    width: 60%;
+    background-color: #3B82F6;
+    color: white;
+    margin: 0 auto;
+    padding: 50px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.action-details h6{
+    font-size: 24px;
+}
+
+.action .card .button {
+    color: #F9FAF8;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: #F9FAF8 2px solid;
+    border-radius: 10px;
+}
+
+.footer {
+    text-align: center;
+    padding: 50px;
+    color: #E5E7EB;
+}
